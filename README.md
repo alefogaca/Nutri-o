@@ -65,7 +65,3 @@ Aplicação front-end desenvolvida em **HTML5, CSS3 e JavaScript puro (Vanilla J
 | **XMLHttpRequest** | Requisições assíncronas (AJAX) |
 | **localStorage** | Persistência do tema |
 | **GitHub Raw** | API externa de pacientes |
-
----
-
-## 📁 Estrutura de Arquivos
